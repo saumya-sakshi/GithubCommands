@@ -1,0 +1,7 @@
+git init
+git status
+git add .
+git remote add origin https://github.com/your-username/your-repo.git
+git commit -m "Initial commit"
+git push -u origin master
+ 
